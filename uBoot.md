@@ -38,3 +38,4 @@ init_sequence_r 내의 내용들 수행, 마지막엔 main_loop 수행.
 ![uBoot Sequence Diagram2](images/uboot/uBoot_seqDiagram2.png
 "uBoot Sequence Diagram2")
 
+StarUML로 그린 원본파일도 같이 올려둠. Git 내려받으면 Images 폴더에 넣어둠.
