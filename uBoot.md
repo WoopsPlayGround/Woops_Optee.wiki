@@ -1,6 +1,6 @@
 # uBoot
 
-## Environment
+## Environment 
 
 Base Fork : https://github.com:linaro-swg/u-boot.git
 
@@ -8,7 +8,7 @@ This is just a mirror of the official U-boot git. The patches should be upstream
 
 ## WorkFlow
 
-![uBoot Sequence Diagram](images/uboot/uBoot_seqDiagram
+![uBoot Sequence Diagram](images/uboot/uBoot_seqDiagram.png
 "uBoot Sequence Diagram")
 
 1 : startup code 
@@ -35,4 +35,6 @@ SPL일 경우 코드 재배치는 수행하지 않는다.
 -	Board_init_r로 점프
 init_sequence_r 내의 내용들 수행, 마지막엔 main_loop 수행.
 
+![uBoot Sequence Diagram2](images/uboot/uBoot_seqDiagram2.png
+"uBoot Sequence Diagram2")
 
