@@ -38,4 +38,12 @@ init_sequence_r 내의 내용들 수행, 마지막엔 main_loop 수행.
 ![uBoot Sequence Diagram2](images/uboot/uBoot_seqDiagram2.png
 "uBoot Sequence Diagram2")
 
+
+
+![uBoot Sequence Diagram3](images/uboot/uBoot_seqDiagram3.png
+"uBoot Sequence Diagram3")
+
+결론은 ATF로 점프함.
+자세하게 적자니 시간이 너무 걸림...
+
 StarUML로 그린 원본파일도 같이 올려둠. Git 내려받으면 Images 폴더에 넣어둠.
